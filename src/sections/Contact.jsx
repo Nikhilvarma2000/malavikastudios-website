@@ -190,8 +190,8 @@ function Contact() {
               </div>
 
               <p className="text-gray-300 leading-relaxed">
-                Huzurnagar, Telangana <br />
-                India
+               MALAVIKA PHOTO STUDIO & PRINTERS,Revenue Colony Rd, Revenue Colony, Prakashreddypet, Hanamkonda, Telangana 506001 <br />
+               India
               </p>
 
             </div>
@@ -280,15 +280,15 @@ function Contact() {
         >
 
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18"
-            width="100%"
-            height="450"
-            style={{ border: 0 }}
-            allowFullScreen=""
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          ></iframe>
-
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60716.041506060355!2d79.46608543395992!3d17.990243914380358!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a334f99e627ab59%3A0x631503848fef61ec!2sMALAVIKA%20PHOTO%20STUDIO%20%26%20PRINTERS!5e0!3m2!1sen!2sin!4v1779373473071!5m2!1sen!2sin"
+          width="100%"
+          height="450"
+          style={{ border: 0 }}
+          allowFullScreen=""
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          className="rounded-[30px]"
+        ></iframe>
         </motion.div>
 
       </div>
