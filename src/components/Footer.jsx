@@ -145,7 +145,7 @@ function Footer() {
                 <FaMapMarkerAlt className="text-yellow-400 mt-1" />
 
                 <p className="text-gray-400">
-                  Warangal, Telangana, India
+                  MALAVIKA PHOTO STUDIO & PRINTERS, Revenue Colony Rd, Revenue Colony, Prakashreddypet, Hanamkonda, Telangana 506001, India
                 </p>
 
               </div>
